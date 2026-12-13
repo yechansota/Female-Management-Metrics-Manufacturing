@@ -43,7 +43,7 @@ The divergence survives a fixed-margin randomization test, five alternative esti
 
 **Figures 1 and 2. The same cells, read two ways.** Each point is the average of one-twelfth of the 2,779 metropolitan-area × manufacturing-subsector cells, ordered by the female share of that cell's workforce.
 
-On the left, women's share of mid-management rises steadily with their share of the workforce. This reproduces the established finding — Taylor, Buck, Bloch and Turgeon (2019) reached it with 195,534 EEO-1 workplaces from 1980–2005 — and it is the measure most workforce reporting relies on.
+On the left, women's share of mid-management rises steadily with their share of the workforce. This reproduces the established finding — [Taylor, Buck, Bloch and Turgeon (2019)](https://doi.org/10.1016/j.soscij.2018.07.005) reached it with 195,534 EEO-1 workplaces from 1980–2005 — and it is the measure most workforce reporting relies on.
 
 On the right, the same cells are measured as women's odds of holding management relative to men's, after absorbing industry and region. Now the line falls. It drops steeply up to a female share of about 0.20, sits near parity until about 0.27, then falls below parity and stays there; there is no upturn. Error bars are 95% intervals, and the dashed line marks parity.
 
